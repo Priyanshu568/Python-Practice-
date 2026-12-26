@@ -7,32 +7,54 @@ This is a **public learning repository** dedicated strictly to practicing Python
 ---
 
 ## 📌 Purpose of This Repository
-* Practice core Python fundamentals (variables, data types, loops, conditionals, functions, strings, and file handling).
+* Practice core Python fundamentals (variables, data types, loops, conditionals, functions, strings, and exception handling).
 * Build small, functional command-line tools from scratch.
 * Track my coding progress over time through regular commits.
 * Maintain a clean archive of practice scripts that can be revisited and improved.
 
-> **Note:** Since this repository is strictly for learning and practice, scripts here are intentionally simple and may not include production-level features like encryption, databases, or advanced error handling.
+> **Note:** Since this repository is strictly for learning and practice, scripts here are intentionally kept simple and focused on core logic rather than production-level deployment.
 
 ---
 
 ## 📂 Repository Contents
 
 ### 1. `password_checker.py` — Password Strength Validator CLI
-An interactive command-line tool that continuously prompts the user for a password and validates it against a set of basic security rules.
+An interactive command-line tool that continuously prompts the user for a password and validates it against basic security rules.
+* **Features:** Continuous `while` loop, case-insensitive `exit` command, and detailed feedback for length (8+ characters), letters, digits, and symbols (`string.punctuation`).
+* **Run:** `python password_checker.py`
 
-#### Features
-* **Continuous input loop** using `while True` so users can test multiple passwords in one session.
-* **Clean exit option**: Type `exit` (case-insensitive) at any time to stop the program.
-* **Detailed validation feedback** that tells the user exactly which criteria are missing:
-  * Minimum length of **8 characters**
-  * At least one **letter** (`a–z`, `A–Z`)
-  * At least one **digit** (`0–9`)
-  * At least one **symbol** (`@`, `#`, `$`, etc., via Python's `string.punctuation`)
-* **Confirmation message** when a password satisfies all conditions.
+### 2. `temp-converter.py` — Temperature Converter
+A utility script that converts temperature values between scales (such as Celsius and Fahrenheit) using standard conversion formulas.
+* **Features:** Takes numeric user input, applies conversion logic cleanly, and prints formatted results.
+* **Run:** `python temp-converter.py`
 
-#### How to Run
-Make sure you have Python 3 installed, then run:
+### 3. `vowel_counter.py` — Vowel Counter
+A string-processing script that counts the number of vowels (`a, e, i, o, u`) present in a user-provided word or sentence.
+* **Features:** Handles uppercase and lowercase letters accurately while iterating through strings.
+* **Run:** `python vowel_counter.py`
 
-```bash
-python password_checker.py
+### 4. `palindrome.py` — Palindrome Checker
+A logic script that checks whether a given word, phrase, or number reads the same forward and backward.
+* **Features:** Uses string manipulation and comparison to verify palindromes reliably.
+* **Run:** `python palindrome.py`
+
+### 5. `fuel.py` — Fuel Gauge
+A script that takes a fraction (`X/Y`) representing a tank's fuel level and outputs the corresponding percentage, or `E` (empty) / `F` (full) at the extremes.
+* **Features:** Uses exception handling (`ValueError`, `ZeroDivisionError`) to safely re-prompt on invalid inputs and rounds percentages to the nearest integer.
+* **Run:** `python fuel.py`
+
+---
+
+## 🛠️ Tech Stack
+* **Language:** Python 3
+* **Standard Libraries Used:** `string`
+* **Tools:** VS Code, Git, GitHub
+
+---
+
+## 🚀 Getting Started (Clone & Run)
+If you want to run any of these practice scripts locally on your machine:
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Priyanshu568/](https://github.com/Priyanshu568/)<your-repo-name>.git
